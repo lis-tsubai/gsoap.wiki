@@ -1,6 +1,6 @@
 build on raspbery pi
 
-autoreconf -f -i
-./configure
-make
+autoreconf -f -i<br/>
+./configure<br/>
+make<br/>
 
